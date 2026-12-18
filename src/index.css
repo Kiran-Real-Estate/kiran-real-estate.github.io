@@ -1,0 +1,91 @@
+@import "@fontsource-variable/anek-latin/wdth.css";
+@import "tailwindcss";
+
+/*
+ * Palette
+ *  canopy    — Bengaluru rain-tree green. Trust, steadiness; the base of the brand.
+ *  marigold  — the gruhapravesha toran. Warmth and the single accent; used as a
+ *              fill behind dark text, never as small text on a light background.
+ *  limestone — cool, slightly green page ground (deliberately not cream).
+ *  moss      — secondary text; 5.4:1 on limestone.
+ */
+@theme {
+  --color-canopy-950: #0c1e15;
+  --color-canopy-900: #122f22;
+  --color-canopy-800: #163a2a;
+  --color-canopy-700: #1e4d38;
+  --color-canopy-600: #2a6249;
+  --color-canopy-200: #c3d3c8;
+  --color-canopy-100: #dce6df;
+  --color-canopy-50: #eef3ef;
+
+  --color-marigold-600: #d98c06;
+  --color-marigold-500: #f2a516;
+  --color-marigold-400: #f7bc45;
+  --color-marigold-100: #fdf0d2;
+
+  --color-limestone: #f2f3ee;
+  --color-limestone-200: #e2e5dc;
+  --color-moss: #56645b;
+
+  --font-sans: "Anek Latin Variable", ui-sans-serif, system-ui, sans-serif;
+  /* The Kannada line is one short string in the logo; a 300 KB webfont isn't worth it.
+     Every phone and desktop ships a Kannada face. */
+  --font-kannada: "Noto Sans Kannada", "Kannada Sangam MN", "Tunga", sans-serif;
+
+  --animate-ray: ray-in 900ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-arch: arch-in 1100ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+
+  @keyframes ray-in {
+    from {
+      opacity: 0;
+      transform: scaleY(0.2);
+    }
+    to {
+      opacity: 1;
+      transform: scaleY(1);
+    }
+  }
+
+  @keyframes arch-in {
+    from {
+      clip-path: inset(100% 0 0 0 round 999px 999px 0 0);
+    }
+    to {
+      clip-path: inset(0 0 0 0 round 999px 999px 0 0);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  ::selection {
+    background-color: var(--color-marigold-400);
+    color: var(--color-canopy-950);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-marigold-500);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
