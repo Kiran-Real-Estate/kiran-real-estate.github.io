@@ -12,6 +12,7 @@ export const PROPERTY_LABELS: Record<PropertyType, string> = {
   independentHouse: "Independent house",
   villa: "Villa",
   site: "Site or plot",
+  agricultural: "Agricultural land",
   commercial: "Shop or office",
 };
 
@@ -34,8 +35,11 @@ export const ANYWHERE_NEARBY = "Anywhere nearby";
 
 export function buildEnquiryMessage(enquiry: Enquiry): string {
   const property = PROPERTY_LABELS[enquiry.propertyType].toLowerCase();
-  const article = enquiry.intent === "buy" || enquiry.intent === "rent" ? (/^[aeiou]/.test(property) ? "an " : "a ") : "";
-  const where = enquiry.area === ANYWHERE_NEARBY ? "around Arekere" : `in ${enquiry.area}`;
+  const isLand = enquiry.propertyType === "agricultural";
+  const needsArticle = (enquiry.intent === "buy" || enquiry.intent === "rent") && !isLand;
+  const article = needsArticle ? (/^[aeiou]/.test(property) ? "an " : "a ") : "";
+  const nearby = isLand ? "on the south side of Bengaluru" : "around Arekere";
+  const where = enquiry.area === ANYWHERE_NEARBY ? nearby : `in ${enquiry.area}`;
 
   const lines = [
     `Hi Kiran Real Estate, this is ${enquiry.name.trim()}.`,

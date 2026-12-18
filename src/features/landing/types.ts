@@ -1,4 +1,4 @@
-export type ServiceId = "buy" | "rent" | "sell" | "plots" | "paperwork";
+export type ServiceId = "buy" | "rent" | "sell" | "plots" | "agricultural" | "paperwork";
 
 export type Service = {
   id: ServiceId;
@@ -30,7 +30,7 @@ export type Faq = {
 
 export type EnquiryIntent = "buy" | "rent" | "sell" | "letOut";
 
-export type PropertyType = "apartment" | "independentHouse" | "villa" | "site" | "commercial";
+export type PropertyType = "apartment" | "independentHouse" | "villa" | "site" | "agricultural" | "commercial";
 
 export type Enquiry = {
   intent: EnquiryIntent;

@@ -1,3 +1,4 @@
+import agriculturalLand from "@/assets/images/agricultural-land.webp";
 import independentHouse from "@/assets/images/independent-house.webp";
 import livingRoom from "@/assets/images/living-room.webp";
 import plotsAerial from "@/assets/images/plots-aerial.webp";
@@ -9,7 +10,7 @@ export const SERVICES: Service[] = [
   {
     id: "buy",
     title: "Buy a home",
-    body: "Apartments, independent houses and villas around Arekere. We shortlist what fits your budget and takes you to see each one.",
+    body: "Apartments, independent houses and villas around Arekere. We shortlist what fits your budget and take you to see each one.",
     whatsappMessage: "Hi, I'm looking to buy a home near Arekere.",
     linkLabel: "Ask about buying",
     image: { src: independentHouse, alt: "Two-storey independent house with a sloping tiled roof and a garden" },
@@ -17,10 +18,18 @@ export const SERVICES: Service[] = [
   {
     id: "plots",
     title: "Plots and sites",
-    body: "BDA and BMRDA-approved sites in new layouts around south Bengaluru. We walk the plot with you, then checks the layout approval and title before you commit.",
+    body: "BDA and BMRDA-approved sites in new layouts around south Bengaluru. We walk the plot with you, then check the layout approval and title before you commit.",
     whatsappMessage: "Hi, I'm interested in buying a site or plot.",
     linkLabel: "Ask about sites",
     image: { src: plotsAerial, alt: "Aerial view of plots and roads among green trees" },
+  },
+  {
+    id: "agricultural",
+    title: "Agricultural land",
+    body: "Farm land on the south side of Bengaluru. We check the RTC (pahani), mutation records and survey sketch before you commit.",
+    whatsappMessage: "Hi, I'm interested in agricultural land on the south side of Bengaluru.",
+    linkLabel: "Ask about farm land",
+    image: { src: agriculturalLand, alt: "Green paddy fields, coconut palms and granite rocks in the countryside" },
   },
   {
     id: "rent",
@@ -83,6 +92,7 @@ export const AREAS = [
   "Bilekahalli",
   "Vijaya Bank Layout",
   "JP Nagar",
+  "Jayanagar",
   "Kodichikkanahalli",
   "Begur",
   "Mico Layout",
@@ -116,7 +126,7 @@ export const FAQS: Faq[] = [
   {
     question: "Which areas do you work in?",
     answer:
-      "Mainly Arekere and the Bannerghatta Road belt: Hulimavu, BTM 2nd Stage, Bilekahalli, Vijaya Bank Layout, JP Nagar, Begur and Gottigere. If you're looking a little further out, ask anyway. We'll tell you honestly whether we can help.",
+      "Mainly Arekere and the Bannerghatta Road belt: Hulimavu, BTM 2nd Stage, Bilekahalli, Vijaya Bank Layout, JP Nagar, Jayanagar, Begur and Gottigere. For agricultural land, we cover the south side of Bengaluru. If you're looking a little further out, ask anyway. We'll tell you honestly whether we can help.",
   },
   {
     question: "What documents should I check before buying a house or site in Bengaluru?",

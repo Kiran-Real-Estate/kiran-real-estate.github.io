@@ -7,9 +7,10 @@ import { SectionHeading } from "./SectionHeading";
 const LAYOUT: Record<ServiceId, { cell: string; image: string }> = {
   buy: { cell: "lg:col-span-3", image: "aspect-[16/10]" },
   plots: { cell: "lg:col-span-3", image: "aspect-[16/10]" },
+  agricultural: { cell: "lg:col-span-2", image: "aspect-[4/3]" },
   rent: { cell: "lg:col-span-2", image: "aspect-[4/3]" },
   sell: { cell: "lg:col-span-2", image: "aspect-[4/3]" },
-  paperwork: { cell: "md:col-span-2 lg:col-span-2", image: "" },
+  paperwork: { cell: "lg:col-span-6", image: "" },
 };
 
 function AskLink({ service, tone }: { service: Service; tone: "light" | "dark" }) {
@@ -58,7 +59,7 @@ function PaperworkCard({ service }: { service: Service }) {
       <DocumentCheckIcon className="size-9 text-marigold-400" />
       <h3 className="mt-5 text-2xl font-bold font-stretch-[88%]">{service.title}</h3>
       <p className="mt-2 leading-relaxed text-canopy-100">{service.body}</p>
-      <ul className="mt-5 space-y-2.5 border-t border-white/10 pt-5">
+      <ul className="mt-5 grid gap-x-8 gap-y-2.5 border-t border-white/10 pt-5 lg:grid-cols-3">
         {DOCUMENTS.map((doc) => (
           <li key={doc} className="flex gap-3 text-canopy-50">
             <span aria-hidden="true" className="mt-2.5 size-1.5 shrink-0 rounded-full bg-marigold-500" />
