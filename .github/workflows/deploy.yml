@@ -31,10 +31,6 @@ jobs:
 
       - run: npm run build
 
-      # SPA fallback: GitHub Pages serves 404.html for unknown paths,
-      # so client-side routes survive a refresh or a direct link.
-      - run: cp dist/index.html dist/404.html
-
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v3
