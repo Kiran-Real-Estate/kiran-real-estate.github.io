@@ -12,7 +12,7 @@ export function Footer() {
         <div>
           <Logo tone="onDark" />
           <p className="mt-5 max-w-sm leading-relaxed">
-            Homes, rentals and sites in Arekere and along Bannerghatta Road, from a broker who's been here since{" "}
+            Homes, rentals, sites and agricultural land in Arekere and across south Bengaluru, from a broker who's been here since{" "}
             {BUSINESS.servingSince}.
           </p>
         </div>

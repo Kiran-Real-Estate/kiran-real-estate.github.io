@@ -9,7 +9,7 @@ const PROMISES = [
   },
   {
     title: "Prices from real deals",
-    body: "Guidance based on what homes on your street actually sold or rented for, not what a portal says.",
+    body: "Guidance based on what property on your street actually sold or rented for, not what a portal says.",
   },
   {
     title: "One person, start to finish",
@@ -41,7 +41,7 @@ export function Approach() {
         <div>
           <SectionHeading
             id="approach-title"
-            title="A home is the biggest cheque most families ever write"
+            title="Property is the biggest cheque most families ever write"
             intro="So it should go to someone you can sit across the table from. That's why people in Arekere keep coming back to Kiran Real Estate, and send their relatives too."
           />
           <dl className="mt-12 grid gap-x-10 gap-y-9 sm:grid-cols-2">

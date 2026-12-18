@@ -77,8 +77,8 @@ export function Services() {
     <section aria-labelledby="services-title" id="services" className="mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:py-32">
       <SectionHeading
         id="services-title"
-        title="Buying, renting, selling or a site of your own"
-        intro="Whatever brings you to Bannerghatta Road, we handle it end to end, from the first visit to the day you get the keys."
+        title="Homes, sites and farm land, to buy, sell or rent"
+        intro="Whatever you're buying, selling or renting, we handle it end to end, from the first visit to registration."
       />
 
       <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-6">

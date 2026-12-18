@@ -70,12 +70,13 @@ export function Hero() {
             id="hero-title"
             className="mt-7 text-[3.1rem] leading-[0.92] font-extrabold font-stretch-[78%] tracking-[-0.01em] sm:text-7xl lg:text-[5.4rem]"
           >
-            Find your home in Arekere with someone who knows every lane.
+            Homes, sites and farm land across south Bengaluru.
           </h1>
 
           <p className="mt-7 max-w-xl text-lg leading-relaxed text-canopy-100 sm:text-xl">
-            For {years} years, {BUSINESS.name} has helped families buy, sell and rent homes and sites across Arekere,
-            Hulimavu, BTM and Bannerghatta Road, and checked the papers before anyone pays.
+            For {years} years, {BUSINESS.name} has helped people buy, sell and rent houses, flats, sites and
+            agricultural land across Arekere, Jayanagar, BTM and Bannerghatta Road, and checked the papers before
+            anyone pays.
           </p>
 
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -122,7 +123,7 @@ export function Hero() {
 
       <ul className="mx-auto grid max-w-7xl grid-cols-1 border-t border-white/10 px-5 sm:grid-cols-3 sm:px-8">
         {[
-          { icon: <KeyIcon className="size-6" />, title: `Since ${BUSINESS.servingSince}`, body: "Helping Arekere families find homes" },
+          { icon: <KeyIcon className="size-6" />, title: `Since ${BUSINESS.servingSince}`, body: "Buying, selling and renting in Arekere" },
           { icon: <ClockIcon className="size-6" />, title: "Open every day", body: "9 AM to 9 PM, Sundays included" },
           { icon: <MapPinIcon className="size-6" />, title: "Walk-in office", body: "BTS Layout Main Road, Arekere" },
         ].map((fact) => (

@@ -71,8 +71,8 @@ export const PROCESS_STEPS: ProcessStep[] = [
     body: "Call, WhatsApp or walk into the office. Area, budget, size, and when you want to move.",
   },
   {
-    title: "See the right homes",
-    body: "We shortlist what fits and arrange visits, so your Saturday isn't spent on houses that were never going to work.",
+    title: "See the right properties",
+    body: "We shortlist what fits and arrange visits, so your Saturday isn't spent on places that were never going to work.",
   },
   {
     title: "Check the papers",
