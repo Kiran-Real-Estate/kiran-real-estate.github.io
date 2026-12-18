@@ -1,4 +1,4 @@
-import familyPooja from "@/assets/images/family-pooja.webp";
+import swingBalcony from "@/assets/images/swing-balcony.webp";
 import { BUSINESS } from "@/shared/config/business";
 import { SectionHeading } from "./SectionHeading";
 
@@ -27,8 +27,8 @@ export function Approach() {
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 py-24 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:py-32">
         <div className="relative mx-auto w-full max-w-sm lg:max-w-none">
           <img
-            src={familyPooja}
-            alt="A family in traditional clothes holding a pooja plate on their housewarming day"
+            src={swingBalcony}
+            alt="A bright balcony with a wooden swing looking out over green hills"
             loading="lazy"
             decoding="async"
             className="aspect-[4/5] w-full rounded-t-full object-cover"
@@ -42,7 +42,7 @@ export function Approach() {
           <SectionHeading
             id="approach-title"
             title="A home is the biggest cheque most families ever write"
-            intro="So it should go to someone you can sit across the table from. That's why people in Arekere keep coming back to Kiran, and send their relatives too."
+            intro="So it should go to someone you can sit across the table from. That's why people in Arekere keep coming back to Kiran Real Estate, and send their relatives too."
           />
           <dl className="mt-12 grid gap-x-10 gap-y-9 sm:grid-cols-2">
             {PROMISES.map((promise) => (

@@ -77,7 +77,7 @@ export function Services() {
       <SectionHeading
         id="services-title"
         title="Buying, renting, selling or a site of your own"
-        intro="Whatever brings you to Bannerghatta Road, Kiran handles it end to end, from the first visit to the day you get the keys."
+        intro="Whatever brings you to Bannerghatta Road, we handle it end to end, from the first visit to the day you get the keys."
       />
 
       <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-6">

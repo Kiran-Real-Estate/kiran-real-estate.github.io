@@ -9,16 +9,16 @@ export const SERVICES: Service[] = [
   {
     id: "buy",
     title: "Buy a home",
-    body: "Apartments, independent houses and villas around Arekere. Kiran shortlists what fits your budget and takes you to see each one.",
-    whatsappMessage: "Hi Kiran, I'm looking to buy a home near Arekere.",
+    body: "Apartments, independent houses and villas around Arekere. We shortlist what fits your budget and takes you to see each one.",
+    whatsappMessage: "Hi, I'm looking to buy a home near Arekere.",
     linkLabel: "Ask about buying",
     image: { src: independentHouse, alt: "Two-storey independent house with a sloping tiled roof and a garden" },
   },
   {
     id: "plots",
     title: "Plots and sites",
-    body: "BDA and BMRDA-approved sites in new layouts around south Bengaluru. Kiran walks the plot with you, then checks the layout approval and title before you commit.",
-    whatsappMessage: "Hi Kiran, I'm interested in buying a site or plot.",
+    body: "BDA and BMRDA-approved sites in new layouts around south Bengaluru. We walk the plot with you, then checks the layout approval and title before you commit.",
+    whatsappMessage: "Hi, I'm interested in buying a site or plot.",
     linkLabel: "Ask about sites",
     image: { src: plotsAerial, alt: "Aerial view of plots and roads among green trees" },
   },
@@ -26,7 +26,7 @@ export const SERVICES: Service[] = [
     id: "rent",
     title: "Rent a home",
     body: "1, 2 and 3 BHK flats and houses for families and working professionals, close to offices on Bannerghatta Road and the Outer Ring Road.",
-    whatsappMessage: "Hi Kiran, I'm looking for a house on rent near Arekere.",
+    whatsappMessage: "Hi, I'm looking for a house on rent near Arekere.",
     linkLabel: "Ask about rentals",
     image: { src: rentalDusk, alt: "Apartment blocks with lit windows in the evening" },
   },
@@ -34,15 +34,15 @@ export const SERVICES: Service[] = [
     id: "sell",
     title: "Sell or let out your property",
     body: "A realistic price based on recent deals nearby, and serious buyers or tenants brought to your door.",
-    whatsappMessage: "Hi Kiran, I'd like to sell or rent out my property.",
+    whatsappMessage: "Hi, I'd like to sell or rent out my property.",
     linkLabel: "Talk about your property",
     image: { src: livingRoom, alt: "Bright living room with sofas, a rug and potted plants" },
   },
   {
     id: "paperwork",
     title: "Paperwork, sorted",
-    body: "Kiran helps you gather and check the documents that matter before money changes hands.",
-    whatsappMessage: "Hi Kiran, I need help checking property documents.",
+    body: "We help you gather and check the documents that matter before money changes hands.",
+    whatsappMessage: "Hi, I need help checking property documents.",
     linkLabel: "Get help with documents",
   },
 ];
@@ -58,12 +58,12 @@ export const DOCUMENTS = [
 
 export const PROCESS_STEPS: ProcessStep[] = [
   {
-    title: "Tell Kiran what you need",
+    title: "Tell us what you need",
     body: "Call, WhatsApp or walk into the office. Area, budget, size, and when you want to move.",
   },
   {
     title: "See the right homes",
-    body: "He shortlists what fits and arranges visits, so your Saturday isn't spent on houses that were never going to work.",
+    body: "We shortlist what fits and arrange visits, so your Saturday isn't spent on houses that were never going to work.",
   },
   {
     title: "Check the papers",
@@ -114,29 +114,29 @@ export const REVIEWS: Review[] = [
 
 export const FAQS: Faq[] = [
   {
-    question: "Which areas does Kiran work in?",
+    question: "Which areas do you work in?",
     answer:
-      "Mainly Arekere and the Bannerghatta Road belt: Hulimavu, BTM 2nd Stage, Bilekahalli, Vijaya Bank Layout, JP Nagar, Begur and Gottigere. If you're looking a little further out, ask anyway. He'll tell you honestly whether he can help.",
+      "Mainly Arekere and the Bannerghatta Road belt: Hulimavu, BTM 2nd Stage, Bilekahalli, Vijaya Bank Layout, JP Nagar, Begur and Gottigere. If you're looking a little further out, ask anyway. We'll tell you honestly whether we can help.",
   },
   {
     question: "What documents should I check before buying a house or site in Bengaluru?",
     answer:
-      "At minimum: the title deed and the chain of earlier sale deeds, the Khata (e-Khata) and recent tax receipts, an encumbrance certificate covering at least 13 years, and the approved building plan or layout approval. For apartments, also the occupancy certificate (OC), the commencement certificate (CC) and RERA registration for new projects. Kiran helps you collect and go through each one before you pay an advance.",
+      "At minimum: the title deed and the chain of earlier sale deeds, the Khata (e-Khata) and recent tax receipts, an encumbrance certificate covering at least 13 years, and the approved building plan or layout approval. For apartments, also the occupancy certificate (OC), the commencement certificate (CC) and RERA registration for new projects. We help you collect and go through each one before you pay an advance.",
   },
   {
-    question: "Can Kiran help with a rental agreement?",
+    question: "Can you help with a rental agreement?",
     answer:
-      "Yes. Once you and the owner agree on rent, deposit and notice period, he can get the rental agreement drafted and printed on e-stamp paper for both sides to sign.",
+      "Yes. Once you and the owner agree on rent, deposit and notice period, we can get the rental agreement drafted and printed on e-stamp paper for both sides to sign.",
   },
   {
     question: "I want to sell or rent out my property. What do you need from me?",
     answer:
-      "Your property's location, size, and the documents you have. Kiran will visit, suggest a price based on recent deals nearby, and bring buyers or tenants who are actually ready to decide.",
+      "Your property's location, size, and the documents you have. We'll visit, suggest a price based on recent deals nearby, and bring buyers or tenants who are actually ready to decide.",
   },
   {
     question: "Do I need an appointment to visit the office?",
     answer:
-      "No. The office on BTS Layout Main Road is open every day from 9 AM to 9 PM. Kiran is often out on site visits, so a quick call before you come saves you a wait.",
+      "No. The office on BTS Layout Main Road is open every day from 9 AM to 9 PM. We're often out on site visits, so a quick call before you come saves you a wait.",
   },
   {
     question: "How is brokerage decided?",

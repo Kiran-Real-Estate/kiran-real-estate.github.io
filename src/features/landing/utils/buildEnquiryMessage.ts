@@ -15,7 +15,7 @@ export const PROPERTY_LABELS: Record<PropertyType, string> = {
   commercial: "Shop or office",
 };
 
-/** What the visitor wants, phrased the way they would say it to Kiran. */
+/** What the visitor wants, phrased the way they would say it to us. */
 const INTENT_PHRASES: Record<EnquiryIntent, string> = {
   buy: "I'm looking to buy",
   rent: "I'm looking to rent",
@@ -38,7 +38,7 @@ export function buildEnquiryMessage(enquiry: Enquiry): string {
   const where = enquiry.area === ANYWHERE_NEARBY ? "around Arekere" : `in ${enquiry.area}`;
 
   const lines = [
-    `Hi Kiran, this is ${enquiry.name.trim()}.`,
+    `Hi Kiran Real Estate, this is ${enquiry.name.trim()}.`,
     `${INTENT_PHRASES[enquiry.intent]} ${article}${property} ${where}.`,
   ];
   if (enquiry.budget.trim()) lines.push(`${BUDGET_LABELS[enquiry.intent]}: ${enquiry.budget.trim()}`);

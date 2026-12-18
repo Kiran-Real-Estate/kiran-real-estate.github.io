@@ -1,4 +1,4 @@
-import auto from "@/assets/images/auto.webp";
+import apartments from "@/assets/images/apartments.webp";
 import tabebuia from "@/assets/images/tabebuia.webp";
 import { MapPinIcon } from "@/shared/components";
 import { AREAS } from "../data/content";
@@ -12,7 +12,7 @@ export function Areas() {
           <SectionHeading
             id="areas-title"
             title="Bannerghatta Road, from Jayadeva to Gottigere"
-            intro="Kiran works where he lives. Ask him what a listing won't tell you: which lanes waterlog in the monsoon, how the water supply really is, and how long the drive to Koramangala or Electronic City takes at 9 AM."
+            intro="We work where we live. Ask us what a listing won't tell you: which lanes waterlog in the monsoon, how the water supply really is, and how long the drive to Koramangala or Electronic City takes at 9 AM."
           />
           <ul className="mt-10 flex flex-wrap gap-2.5" aria-label="Areas covered">
             {AREAS.map((area, i) => (
@@ -38,8 +38,8 @@ export function Areas() {
             className="aspect-[4/3] w-full rounded-[2rem] object-cover"
           />
           <img
-            src={auto}
-            alt="A green and yellow Bengaluru auto-rickshaw on the road"
+            src={apartments}
+            alt="White apartment towers in south Bengaluru"
             loading="lazy"
             decoding="async"
             className="absolute bottom-0 -left-2 aspect-[4/3] w-[48%] rounded-[1.5rem] object-cover ring-8 ring-canopy-50 sm:-left-8"

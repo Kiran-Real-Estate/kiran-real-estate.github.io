@@ -74,7 +74,7 @@ export function Hero() {
           </h1>
 
           <p className="mt-7 max-w-xl text-lg leading-relaxed text-canopy-100 sm:text-xl">
-            For {years} years, {BUSINESS.owner} has helped families buy, sell and rent homes and sites across Arekere,
+            For {years} years, {BUSINESS.name} has helped families buy, sell and rent homes and sites across Arekere,
             Hulimavu, BTM and Bannerghatta Road, and checked the papers before anyone pays.
           </p>
 
@@ -83,13 +83,13 @@ export function Hero() {
               Call {BUSINESS.phoneDisplay}
             </ButtonLink>
             <ButtonLink
-              href={whatsappLink("Hi Kiran, I found you on your website. I'm looking for a property.")}
+              href={whatsappLink("Hi, I found Kiran Real Estate on your website. I'm looking for a property.")}
               external
               size="lg"
               variant="outlineLight"
               icon={<WhatsAppIcon className="size-5" />}
             >
-              WhatsApp Kiran
+              WhatsApp us
             </ButtonLink>
           </div>
         </div>

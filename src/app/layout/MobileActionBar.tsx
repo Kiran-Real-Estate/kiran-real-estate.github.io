@@ -11,10 +11,10 @@ export function MobileActionBar() {
         className="flex h-12 items-center justify-center gap-2 rounded-full bg-canopy-800 font-semibold text-white"
       >
         <PhoneIcon className="size-5" />
-        Call Kiran
+        Call us
       </a>
       <a
-        href={whatsappLink("Hi Kiran, I found you on your website.")}
+        href={whatsappLink("Hi, I found Kiran Real Estate on your website.")}
         target="_blank"
         rel="noopener noreferrer"
         className="flex h-12 items-center justify-center gap-2 rounded-full bg-marigold-500 font-semibold text-canopy-950"

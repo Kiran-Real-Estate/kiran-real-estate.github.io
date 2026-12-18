@@ -6,7 +6,6 @@
 export const BUSINESS = {
   name: "Kiran Real Estate",
   nameKannada: "ಕಿರಣ್ ರಿಯಲ್ ಎಸ್ಟೇಟ್",
-  owner: "Kiran",
 
   phoneDisplay: "98806 59010",
   phoneE164: "+919880659010",

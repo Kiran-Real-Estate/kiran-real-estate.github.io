@@ -46,7 +46,7 @@ export function Enquiry() {
   const onSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (!values.name.trim()) {
-      setNameError("Add your name so Kiran knows who he's talking to.");
+      setNameError("Add your name so we know who we're talking to.");
       return;
     }
     setNameError(null);
@@ -64,7 +64,7 @@ export function Enquiry() {
             id="enquiry-title"
             className="text-[2.6rem] leading-[0.95] font-extrabold font-stretch-[80%] tracking-[-0.01em] text-canopy-900 sm:text-[3.4rem]"
           >
-            Tell Kiran what you're looking for
+            Tell us what you're looking for
           </h2>
           <p className="mt-5 max-w-md text-lg leading-relaxed text-moss">
             Pick a few details and your message opens in WhatsApp, ready to send. Nothing is stored on this website.
@@ -190,7 +190,7 @@ export function Enquiry() {
           </button>
 
           <output className="mt-4 block min-h-6 text-center text-moss">
-            {sent && "Your message is ready in WhatsApp. Press send there to reach Kiran."}
+            {sent && "Your message is ready in WhatsApp. Press send there to reach us."}
           </output>
         </form>
       </div>

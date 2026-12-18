@@ -14,8 +14,8 @@ export function Contact() {
             Drop by the office
           </h2>
           <p className="mt-5 max-w-md text-lg leading-relaxed text-moss">
-            Come in for a chat, no appointment needed. Kiran is often out on site visits, so call ahead and he'll make
-            sure he's there.
+            Come in for a chat, no appointment needed. We're often out on site visits, so call ahead and we'll make
+            sure someone is there.
           </p>
 
           <dl className="mt-10 space-y-7">
@@ -60,7 +60,7 @@ export function Contact() {
               Get directions
             </ButtonLink>
             <ButtonLink
-              href={whatsappLink("Hi Kiran, I'd like to visit your office.")}
+              href={whatsappLink("Hi, I'd like to visit the Kiran Real Estate office.")}
               external
               variant="outlineDark"
               icon={<WhatsAppIcon className="size-5" />}

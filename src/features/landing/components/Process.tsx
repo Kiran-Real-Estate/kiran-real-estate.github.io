@@ -8,7 +8,7 @@ export function Process() {
       <SectionHeading
         id="process-title"
         title="From first call to the keys in your hand"
-        intro="Four steps, with Kiran alongside you for every one."
+        intro="Four steps, with us alongside you for every one."
       />
 
       <ol className="relative mt-16 grid gap-10 md:grid-cols-2 lg:grid-cols-4 lg:gap-8">

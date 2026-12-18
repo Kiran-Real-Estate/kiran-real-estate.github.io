@@ -9,7 +9,7 @@ export function Faq() {
         <SectionHeading
           id="faq-title"
           title="Questions people ask before calling"
-          intro="Straight answers. If yours isn't here, Kiran is a phone call away."
+          intro="Straight answers. If yours isn't here, we're a phone call away."
         />
       </div>
 
