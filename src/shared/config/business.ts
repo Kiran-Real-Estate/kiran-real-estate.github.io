@@ -11,6 +11,7 @@ export const BUSINESS = {
   phoneE164: "+919880659010",
   /** Assumes the listed mobile is also on WhatsApp. */
   whatsappNumber: "919880659010",
+  email: "kiranrealestate18@gmail.com",
 
   address: {
     line1: "863, BTS Layout Main Road",
@@ -36,6 +37,7 @@ const MAPS_QUERY = encodeURIComponent(
 
 export const LINKS = {
   call: `tel:${BUSINESS.phoneE164}`,
+  email: `mailto:${BUSINESS.email}`,
   directions: `https://www.google.com/maps/dir/?api=1&destination=${MAPS_QUERY}`,
   mapEmbed: `https://maps.google.com/maps?q=${MAPS_QUERY}&z=16&output=embed`,
 } as const;

@@ -43,6 +43,9 @@ export function Footer() {
           <a href={LINKS.call} className="mt-3 inline-block font-semibold text-marigold-400 hover:text-marigold-500">
             {BUSINESS.phoneDisplay}
           </a>
+          <a href={LINKS.email} className="mt-2 block break-all hover:text-white">
+            {BUSINESS.email}
+          </a>
         </address>
       </div>
 

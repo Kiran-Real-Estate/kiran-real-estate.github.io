@@ -1,4 +1,4 @@
-import { ButtonLink, ClockIcon, MapPinIcon, PhoneIcon, WhatsAppIcon } from "@/shared/components";
+import { ButtonLink, ClockIcon, MailIcon, MapPinIcon, PhoneIcon, WhatsAppIcon } from "@/shared/components";
 import { BUSINESS, LINKS } from "@/shared/config/business";
 import { whatsappLink } from "@/shared/utils";
 
@@ -50,6 +50,17 @@ export function Contact() {
               <dd>
                 <a href={LINKS.call} className="text-lg font-semibold text-canopy-900 underline decoration-marigold-500 decoration-2 underline-offset-4">
                   {BUSINESS.phoneDisplay}
+                </a>
+              </dd>
+            </div>
+            <div className="flex gap-4">
+              <dt>
+                <MailIcon className="size-6 text-canopy-700" />
+                <span className="sr-only">Email</span>
+              </dt>
+              <dd className="min-w-0">
+                <a href={LINKS.email} className="text-lg font-semibold break-all text-canopy-900 underline decoration-marigold-500 decoration-2 underline-offset-4">
+                  {BUSINESS.email}
                 </a>
               </dd>
             </div>
