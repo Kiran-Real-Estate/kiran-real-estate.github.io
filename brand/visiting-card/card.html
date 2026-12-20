@@ -1,0 +1,115 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Kiran Real Estate visiting card</title><style>
+@font-face{font-family:Anek;src:url("../../web/node_modules/@fontsource-variable/anek-latin/files/anek-latin-latin-wdth-normal.woff2") format("woff2");font-weight:100 800;font-stretch:75% 125%}
+/* Trim 89 x 51 mm (3.5 x 2 in) + 3 mm bleed each side = 95 x 57 mm. Safe area: 4 mm inside trim. */
+@page{size:95mm 57mm;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#ddd}
+body{font-family:Anek,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.card{width:95mm;height:57mm;position:relative;overflow:hidden;break-after:page}
+.gold{background:linear-gradient(100deg,#b9801e 0%,#e7b24a 22%,#fbe3a0 42%,#d89b2f 60%,#f6d27c 80%,#b9801e 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* FRONT */
+.front{background:radial-gradient(120% 140% at 50% 30%,#123e6e 0%,#0a2540 55%,#06182b 100%);color:#fff}
+.front .water{position:absolute;right:-14mm;bottom:-16mm;width:62mm;opacity:.09}
+.front .water2{position:absolute;left:-18mm;top:-20mm;width:48mm;opacity:.06;transform:rotate(180deg)}
+.front .frame{position:absolute;inset:7.2mm;border:.25mm solid rgba(231,178,74,.55);border-radius:1.2mm}
+.front .frame::after{content:"";position:absolute;inset:.8mm;border:.12mm solid rgba(231,178,74,.3);border-radius:.8mm}
+.front .stack{position:absolute;inset:3mm;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.front .mark{width:15mm;height:15mm}
+.front .name{margin-top:1.6mm;font-size:17pt;font-weight:800;font-stretch:84%;letter-spacing:.22em;line-height:1;padding-left:.22em}
+.front .re{margin-top:1.1mm;font-size:6.6pt;font-weight:600;letter-spacing:.62em;padding-left:.62em;color:#e8f1fc}
+.front .kn{margin-top:1.4mm;font-family:"Kannada Sangam MN","Noto Sans Kannada",sans-serif;font-size:6.4pt;color:#f3d48a;letter-spacing:.04em}
+.front .rule{margin-top:2mm;display:flex;align-items:center;gap:1.6mm;width:34mm}
+.front .rule i{flex:1;height:.2mm;background:linear-gradient(90deg,transparent,#e7b24a)}
+.front .rule i:last-child{background:linear-gradient(90deg,#e7b24a,transparent)}
+.front .rule b{width:1.3mm;height:1.3mm;transform:rotate(45deg);background:#e7b24a}
+.front .est{margin-top:1.6mm;font-size:5.8pt;font-weight:600;letter-spacing:.38em;padding-left:.38em;color:#f3d48a}
+
+/* BACK */
+.back{background:#fbfcfe;color:#0a2540}
+.back .band{position:absolute;left:0;right:0;bottom:0;height:10.2mm;background:linear-gradient(100deg,#0a2540,#123e6e)}
+.back .band::before{content:"";position:absolute;left:0;right:0;top:0;height:.45mm;background:linear-gradient(90deg,#b9801e,#fbe3a0,#d89b2f,#f6d27c,#b9801e)}
+.back .tint{position:absolute;right:-10mm;top:-12mm;width:46mm;opacity:.06}
+.back .inner{position:absolute;left:7.5mm;right:7.5mm;top:7mm;bottom:3mm}
+.back .head{display:flex;align-items:center;gap:1.8mm}
+.back .head svg{width:7.6mm;height:7.6mm;flex:none}
+.back .brand{font-size:10.2pt;font-weight:800;font-stretch:84%;color:#0e3a66;line-height:1}
+.back .brand span{font-weight:500}
+.back .tag{margin-top:.8mm;font-size:5.2pt;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#a86f12}
+.back .cols{margin-top:2.6mm;display:flex;justify-content:space-between;gap:3mm}
+.back ul{list-style:none;display:grid;gap:1.25mm;font-size:6.9pt;line-height:1.15;color:#16324f}
+.back li{display:flex;align-items:flex-start;gap:1.6mm}
+.back li svg{width:2.9mm;height:2.9mm;flex:none;color:#1666c5;margin-top:.05mm}
+.back li strong{font-weight:700;color:#0a2540;letter-spacing:.02em}
+.back li em{font-style:normal;font-size:5.2pt;font-weight:600;color:#4a5f78;letter-spacing:.1em;text-transform:uppercase;margin-left:1.4mm;position:relative;top:-.15mm}
+.back .qrbox{flex:none;width:21mm;text-align:center;margin-top:-1mm}
+.back .qrwrap{width:21mm;height:21mm;padding:2.3mm;border-radius:1.6mm;background:#fff;box-shadow:0 0 0 .25mm #c4defa}
+.back .qr{width:100%;height:100%;display:block}
+.back .qrlabel{margin-top:1mm;font-size:5.2pt;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#0e3a66}
+.back .foot{position:absolute;left:7.5mm;right:7.5mm;bottom:3mm;height:7.2mm;display:flex;align-items:center;justify-content:space-between;color:#e0eefd;font-size:6.2pt;letter-spacing:.06em}
+.back .foot b{font-weight:600}
+
+/* Screen preview only */
+@media screen{body{display:flex;gap:10mm;padding:10mm;flex-wrap:wrap}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2=".4"><stop offset="0" stop-color="#c98d26"/><stop offset=".45" stop-color="#fbe3a0"/><stop offset="1" stop-color="#d89b2f"/></linearGradient>
+ <symbol id="mark-dark" viewBox="0 0 64 64">
+  <g stroke="url(#g)" stroke-width="2.4" stroke-linecap="round"><path d="M32 6V2.5"/><path d="M24.5 8.2 22.6 5.2"/><path d="M39.5 8.2 41.4 5.2"/><path d="M19 12.6 15.8 11"/><path d="M45 12.6 48.2 11"/></g>
+  <path d="M25 15.5a7 7 0 0 1 14 0z" fill="url(#g)"/>
+  <path d="M5 33 32 13l27 20" fill="none" stroke="#fff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="25" y="24" width="12" height="34" rx="1.2" fill="#fff"/>
+  <rect x="13" y="36" width="10" height="22" rx="1.2" fill="#9cc6f5"/>
+  <rect x="39" y="31" width="12" height="27" rx="1.2" fill="#9cc6f5"/>
+  <g fill="#0a2540"><rect x="28" y="28" width="2.4" height="2.4"/><rect x="31.8" y="28" width="2.4" height="2.4"/><rect x="28" y="33" width="2.4" height="2.4"/><rect x="31.8" y="33" width="2.4" height="2.4"/><rect x="28" y="38" width="2.4" height="2.4"/><rect x="31.8" y="38" width="2.4" height="2.4"/><rect x="28" y="43" width="2.4" height="2.4"/><rect x="31.8" y="43" width="2.4" height="2.4"/><path d="M29.2 58v-5a1.8 1.8 0 0 1 3.6 0v5z"/>
+  <rect x="16" y="40" width="4" height="2.4"/><rect x="16" y="45" width="4" height="2.4"/><rect x="42" y="35" width="2.4" height="2.4"/><rect x="45.8" y="35" width="2.4" height="2.4"/><rect x="42" y="40" width="2.4" height="2.4"/><rect x="45.8" y="40" width="2.4" height="2.4"/><rect x="42" y="45" width="2.4" height="2.4"/><rect x="45.8" y="45" width="2.4" height="2.4"/></g>
+  <path d="M8 58h48" stroke="url(#g)" stroke-width="2.6" stroke-linecap="round"/>
+ </symbol>
+ <symbol id="mark-light" viewBox="0 0 64 64">
+  <g stroke="#F2A516" stroke-width="2.4" stroke-linecap="round"><path d="M32 6V2.5"/><path d="M24.5 8.2 22.6 5.2"/><path d="M39.5 8.2 41.4 5.2"/><path d="M19 12.6 15.8 11"/><path d="M45 12.6 48.2 11"/></g>
+  <path d="M25 15.5a7 7 0 0 1 14 0z" fill="#F2A516"/>
+  <path d="M5 33 32 13l27 20" fill="none" stroke="#135299" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="25" y="24" width="12" height="34" rx="1.2" fill="#135299"/>
+  <rect x="13" y="36" width="10" height="22" rx="1.2" fill="#2F80E4"/>
+  <rect x="39" y="31" width="12" height="27" rx="1.2" fill="#2F80E4"/>
+  <g fill="#fff"><rect x="28" y="28" width="2.4" height="2.4"/><rect x="31.8" y="28" width="2.4" height="2.4"/><rect x="28" y="33" width="2.4" height="2.4"/><rect x="31.8" y="33" width="2.4" height="2.4"/><rect x="28" y="38" width="2.4" height="2.4"/><rect x="31.8" y="38" width="2.4" height="2.4"/><rect x="28" y="43" width="2.4" height="2.4"/><rect x="31.8" y="43" width="2.4" height="2.4"/><path d="M29.2 58v-5a1.8 1.8 0 0 1 3.6 0v5z"/>
+  <rect x="16" y="40" width="4" height="2.4"/><rect x="16" y="45" width="4" height="2.4"/><rect x="42" y="35" width="2.4" height="2.4"/><rect x="45.8" y="35" width="2.4" height="2.4"/><rect x="42" y="40" width="2.4" height="2.4"/><rect x="45.8" y="40" width="2.4" height="2.4"/><rect x="42" y="45" width="2.4" height="2.4"/><rect x="45.8" y="45" width="2.4" height="2.4"/></g>
+  <path d="M8 58h48" stroke="#0E3A66" stroke-width="2.6" stroke-linecap="round"/>
+ </symbol>
+ <symbol id="roofline" viewBox="0 0 64 64"><path d="M5 33 32 13l27 20M13 58V36h10v22M25 58V24h12v34M39 58V31h12v27M8 58h48" fill="none" stroke="#e7b24a" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+</defs></svg>
+
+<section class="card front">
+  <svg class="water"><use href="#roofline"/></svg>
+  <div class="frame"></div>
+  <div class="stack">
+    <svg class="mark"><use href="#mark-dark"/></svg>
+    <div class="name gold">KIRAN</div>
+    <div class="re">REAL ESTATE</div>
+    <div class="kn" lang="kn">ಕಿರಣ್ ರಿಯಲ್ ಎಸ್ಟೇಟ್</div>
+    <div class="rule"><i></i><b></b><i></i></div>
+    <div class="est">ESTD. 15 · 08 · 1986</div>
+  </div>
+</section>
+
+<section class="card back">
+  <svg class="tint"><use href="#roofline"/></svg>
+  <div class="band"></div>
+  <div class="inner">
+    <div class="head">
+      <svg><use href="#mark-light"/></svg>
+      <div><div class="brand">Kiran <span>Real Estate</span></div><div class="tag">Residential &amp; Commercial · Plots · Agri Land</div></div>
+    </div>
+    <div class="cols">
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h3.5l1.8 4.4-2.3 1.4a11 11 0 0 0 6.2 6.2l1.4-2.3L20 15.5V19a2 2 0 0 1-2.2 2A17 17 0 0 1 3 6.2 2 2 0 0 1 5 4Z"/></svg><span><strong>98806 59010</strong><em>Call</em></span></li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.2-1.36A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3.08.8.82-3-.2-.31a8.2 8.2 0 1 1 6.96 3.84Zm4.5-6.14c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.78.96-.14.17-.29.19-.53.07a6.7 6.7 0 0 1-1.98-1.23 7.5 7.5 0 0 1-1.37-1.7c-.14-.25 0-.38.11-.5l.37-.43c.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.66.31 2.75 2.75 0 0 0-.86 2.05 4.8 4.8 0 0 0 1 2.54 11 11 0 0 0 4.2 3.71c.59.26 1.05.41 1.4.52.6.19 1.13.16 1.56.1.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.15-1.17-.06-.1-.22-.17-.47-.29Z"/></svg><span><strong>99645 62227</strong><em>WhatsApp</em></span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg><span>kiranrealestate18@gmail.com</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>863, BTS Layout Main Road, Jai Maruthi Layout,<br>Arekere, Bengaluru 560076</span></li>
+      </ul>
+      <div class="qrbox"><div class="qrwrap"><svg class="qr" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25 25" class="segno"><path class="qrline" stroke="#0a2540" d="M0 0.5h7m3 0h1m2 0h2m3 0h7m-25 1h1m5 0h1m3 0h1m1 0h1m2 0h2m1 0h1m5 0h1m-25 1h1m1 0h3m1 0h1m1 0h3m3 0h2m2 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m1 0h2m3 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-25 1h1m1 0h3m1 0h1m1 0h1m1 0h3m1 0h1m3 0h1m1 0h3m1 0h1m-25 1h1m5 0h1m1 0h1m1 0h1m2 0h4m1 0h1m5 0h1m-25 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-17 1h1m1 0h3m2 0h1m-16 1h1m1 0h5m2 0h1m1 0h1m1 0h1m1 0h2m1 0h5m-23 1h2m2 0h2m4 0h1m3 0h1m4 0h1m3 0h1m-24 1h4m1 0h3m2 0h2m2 0h3m1 0h4m1 0h2m-23 1h3m2 0h1m1 0h2m1 0h1m2 0h1m1 0h3m4 0h1m-24 1h3m1 0h3m2 0h4m2 0h1m1 0h3m1 0h3m-25 1h2m1 0h2m2 0h2m1 0h1m1 0h1m1 0h1m4 0h1m1 0h1m1 0h1m-24 1h1m1 0h2m2 0h1m3 0h1m3 0h4m1 0h3m1 0h2m-25 1h1m1 0h1m1 0h2m1 0h3m1 0h1m2 0h1m1 0h1m2 0h2m3 0h1m-25 1h1m1 0h2m1 0h2m1 0h2m3 0h1m2 0h5m1 0h1m-15 1h5m1 0h3m3 0h2m-22 1h7m2 0h1m2 0h3m1 0h1m1 0h1m1 0h1m1 0h3m-25 1h1m5 0h1m1 0h5m2 0h2m3 0h2m-22 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1m1 0h6m1 0h1m-23 1h1m1 0h3m1 0h1m1 0h2m1 0h2m1 0h1m2 0h2m1 0h5m-25 1h1m1 0h3m1 0h1m1 0h1m3 0h2m7 0h2m1 0h1m-25 1h1m5 0h1m2 0h4m2 0h3m1 0h3m2 0h1m-25 1h7m1 0h1m4 0h1m3 0h8"/></svg></div><div class="qrlabel">Scan to WhatsApp</div></div>
+    </div>
+  </div>
+  <div class="foot"><span>Open every day · <b>9 AM – 9 PM</b></span><span>kiran-real-estate.github.io</span></div>
+</section>
+</body></html>

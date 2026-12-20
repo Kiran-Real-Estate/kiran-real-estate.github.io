@@ -1,0 +1,258 @@
+@import "@fontsource-variable/anek-latin/wdth.css";
+@import "tailwindcss";
+
+/*
+ * Palette
+ *  ocean     — clear sky blue. Trust and openness; the base of the brand.
+ *              800/700 carry white text (7.8:1 and 5.6:1); 900/950 are for text.
+ *  marigold  — the gruhapravesha toran. Warmth and the single accent; used as a
+ *              fill behind dark text, never as small text on a light background.
+ *  mist      — bright, faintly blue page ground.
+ *  steel     — secondary text; 6.3:1 on mist.
+ *  leaf      — mango-leaf green, only for the toran's leaves.
+ */
+@theme {
+  --color-ocean-950: #0a2540;
+  --color-ocean-900: #0e3a66;
+  --color-ocean-800: #135299;
+  --color-ocean-700: #1666c5;
+  --color-ocean-600: #2f80e4;
+  --color-ocean-200: #c4defa;
+  --color-ocean-100: #e0eefd;
+  --color-ocean-50: #f0f7ff;
+
+  --color-marigold-600: #d98c06;
+  --color-marigold-500: #f2a516;
+  --color-marigold-400: #f7bc45;
+  --color-marigold-100: #fdf0d2;
+
+  --color-mist: #f7fbff;
+  --color-mist-200: #e3edf8;
+  --color-steel: #4a5f78;
+
+  --color-leaf-700: #2f7a4d;
+  --color-leaf-600: #3f9460;
+
+  --font-sans: "Anek Latin Variable", ui-sans-serif, system-ui, sans-serif;
+  /* The Kannada line is one short string in the logo; a 300 KB webfont isn't worth it.
+     Every phone and desktop ships a Kannada face. */
+  --font-kannada: "Noto Sans Kannada", "Kannada Sangam MN", "Tunga", sans-serif;
+
+  --animate-ray: ray-in 900ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-arch: arch-in 1100ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-rise: rise-in 800ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-drop: drop-in 260ms ease-out both;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-blob: blob 18s ease-in-out infinite;
+  --animate-kenburns: kenburns 18s ease-in-out infinite alternate;
+
+  @keyframes rise-in {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes drop-in {
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  @keyframes blob {
+    0%,
+    100% {
+      transform: translate(0, 0) scale(1);
+    }
+    33% {
+      transform: translate(40px, -30px) scale(1.08);
+    }
+    66% {
+      transform: translate(-30px, 25px) scale(0.95);
+    }
+  }
+
+  @keyframes kenburns {
+    from {
+      transform: scale(1);
+    }
+    to {
+      transform: scale(1.08) translate(-1%, -1%);
+    }
+  }
+
+  @keyframes shimmer {
+    to {
+      background-position: -200% center;
+    }
+  }
+
+  @keyframes ray-in {
+    from {
+      opacity: 0;
+      transform: scaleY(0.2);
+    }
+    to {
+      opacity: 1;
+      transform: scaleY(1);
+    }
+  }
+
+  @keyframes arch-in {
+    from {
+      clip-path: inset(100% 0 0 0 round 999px 999px 0 0);
+    }
+    to {
+      clip-path: inset(0 0 0 0 round 999px 999px 0 0);
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  ::selection {
+    background-color: var(--color-marigold-400);
+    color: var(--color-ocean-950);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-marigold-500);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+/*
+ * Scroll reveal. Only hidden once the inline script in index.html has marked
+ * <html class="js">, so prerendered pages stay readable without JavaScript.
+ * The observer in useScrollReveal adds .is-visible.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  .js [data-reveal] {
+    opacity: 0;
+    transform: translateY(28px);
+    transition:
+      opacity 700ms cubic-bezier(0.2, 0.7, 0.2, 1),
+      transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+
+  .js [data-reveal="line"] {
+    transform: scaleX(0);
+    transition-duration: 1400ms;
+  }
+
+  .js [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@layer components {
+  /* Cards rise and deepen their shadow on hover. */
+  .lift {
+    transition:
+      transform 350ms cubic-bezier(0.2, 0.7, 0.2, 1),
+      box-shadow 350ms ease,
+      opacity 700ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  .lift:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 28px 50px -24px rgb(14 58 102 / 0.45);
+  }
+
+  /* A light sweep across filled buttons on hover. */
+  .btn-shine {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .btn-shine::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(110deg, transparent 30%, rgb(255 255 255 / 0.45) 50%, transparent 70%);
+    transform: translateX(-120%);
+    transition: transform 700ms ease;
+  }
+
+  .btn-shine:hover::after {
+    transform: translateX(120%);
+  }
+
+  /* Underline that grows from the left. */
+  .nav-link {
+    background: linear-gradient(currentColor, currentColor) left bottom / 0 2px no-repeat;
+    padding-bottom: 2px;
+    transition:
+      background-size 300ms ease,
+      color 200ms ease;
+  }
+
+  .nav-link:hover {
+    background-size: 100% 2px;
+  }
+
+  /* Slow blue-to-marigold gleam across a headline phrase. */
+  .text-shimmer {
+    background: linear-gradient(
+        100deg,
+        var(--color-ocean-700) 0%,
+        var(--color-ocean-600) 35%,
+        var(--color-marigold-500) 50%,
+        var(--color-ocean-600) 65%,
+        var(--color-ocean-700) 100%
+      )
+      0 center / 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .text-shimmer {
+      animation: shimmer 6s linear infinite;
+    }
+  }
+}
